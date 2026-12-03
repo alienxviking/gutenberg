@@ -11,6 +11,7 @@ import { store as editorStore } from '../../store';
 import CreateNewTemplateModal from './create-new-template-modal';
 import { useAllowSwitchingTemplates } from './hooks';
 import PostPanelRow from '../post-panel-row';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 // The default template is stored as an empty string, but the select treats an
 // empty value as no selection and shows its placeholder.
@@ -217,6 +218,7 @@ function PostTemplateDropdownContent( { onClose } ) {
 }
 
 function ClassicThemeControl() {
+	deprecateInspectorComponent( 'wp.editor.PageTemplate' );
 	const [ popoverAnchor, setPopoverAnchor ] = useState( null );
 	// Memoize popoverProps to avoid returning a new object every time.
 	const popoverProps = useMemo(
@@ -257,5 +259,7 @@ function ClassicThemeControl() {
  * The dropdown menu includes a button for toggling the menu, a list of available templates, and options for creating and editing templates.
  *
  * @return {React.ReactNode} The rendered ClassicThemeControl component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default ClassicThemeControl;

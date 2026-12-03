@@ -5,6 +5,7 @@ import {
 } from '@wordpress/components';
 import { useDispatch, useSelect } from '@wordpress/data';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 const COMMENT_OPTIONS = [
 	{
@@ -23,6 +24,7 @@ const COMMENT_OPTIONS = [
 ];
 
 function PostComments() {
+	deprecateInspectorComponent( 'wp.editor.PostComments' );
 	const commentStatus = useSelect(
 		( select ) =>
 			select( editorStore ).getEditedPostAttribute( 'comment_status' ) ??
@@ -55,5 +57,7 @@ function PostComments() {
  * A form for managing comment status.
  *
  * @return {React.ReactNode} The rendered PostComments component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default PostComments;

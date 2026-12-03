@@ -9,6 +9,7 @@ import {
 } from '@wordpress/ui';
 import { store as editorStore } from '../../store';
 import { useAuthorsQuery } from './hook';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 const EMPTY_ARRAY = [];
 const SEARCH_DEBOUNCE_MS = 300;
@@ -19,8 +20,11 @@ const isSameAuthor = ( authorA, authorB ) => authorA.value === authorB.value;
  * Renders the control for selecting the post author.
  *
  * @return {React.ReactNode} The rendered component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 function PostAuthorControl() {
+	deprecateInspectorComponent( 'wp.editor.PostAuthor' );
 	const [ inputValue, setInputValue ] = useState( '' );
 	const [ search, setSearch ] = useState( '' );
 	const debouncedSetSearch = useDebounce( setSearch, SEARCH_DEBOUNCE_MS );

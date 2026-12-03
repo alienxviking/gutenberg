@@ -9,13 +9,17 @@ import PostURLCheck from './check';
 import PostURL from './index';
 import PostPanelRow from '../post-panel-row';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 /**
  * Renders the `PostURLPanel` component.
  *
  * @return {React.ReactNode} The rendered PostURLPanel component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostURLPanel() {
+	deprecateInspectorComponent( 'wp.editor.PostURLPanel' );
 	const { isFrontPage } = useSelect( ( select ) => {
 		const { getCurrentPostId } = select( editorStore );
 		const { getEditedEntityRecord, canUser } = select( coreStore );

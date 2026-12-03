@@ -22,6 +22,7 @@ import {
 import { store as coreStore } from '@wordpress/core-data';
 import PostFeaturedImageCheck from './check';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 const ALLOWED_MEDIA_TYPES = [ 'image' ];
 
@@ -91,6 +92,7 @@ function PostFeaturedImage( {
 	noticeOperations,
 	isRequestingFeaturedImageMedia,
 } ) {
+	deprecateInspectorComponent( 'wp.editor.PostFeaturedImage' );
 	const returnsFocusRef = useRef( false );
 	const [ isLoading, setIsLoading ] = useState( false );
 	const { getSettings } = useSelect( blockEditorStore );
@@ -368,6 +370,8 @@ const applyWithDispatch = withDispatch(
  * @param {Object}   props.noticeOperations Operations for managing notices.
  *
  * @return {Element} Component to be rendered .
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default compose(
 	withNotices,

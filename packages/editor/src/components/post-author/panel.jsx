@@ -10,6 +10,7 @@ import PostAuthorControl from './index';
 import PostPanelRow from '../post-panel-row';
 import { BASE_QUERY } from './constants';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 function PostAuthorToggle( { isOpen, onClick } ) {
 	const { postAuthor } = useSelect( ( select ) => {
@@ -40,8 +41,11 @@ function PostAuthorToggle( { isOpen, onClick } ) {
  * Renders the Post Author Panel component.
  *
  * @return {React.ReactNode} The rendered component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export function PostAuthor() {
+	deprecateInspectorComponent( 'wp.editor.PostAuthorPanel' );
 	// Use internal state instead of a ref to make sure that the component
 	// re-renders when the popover's anchor updates.
 	const [ popoverAnchor, setPopoverAnchor ] = useState( null );

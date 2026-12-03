@@ -5,6 +5,7 @@ import { store as coreStore } from '@wordpress/core-data';
 import { store as editorStore } from '../../store';
 import PostFeaturedImage from './index';
 import PostFeaturedImageCheck from './check';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 const PANEL_NAME = 'featured-image';
 
@@ -16,8 +17,11 @@ const PANEL_NAME = 'featured-image';
  *
  * @return {React.ReactNode} The component to be rendered.
  * Return Null if the editor panel is disabled for featured image.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostFeaturedImagePanel( { withPanelBody = true } ) {
+	deprecateInspectorComponent( 'wp.editor.PostFeaturedImagePanel' );
 	const { postType, isEnabled, isOpened } = useSelect( ( select ) => {
 		const {
 			getEditedPostAttribute,

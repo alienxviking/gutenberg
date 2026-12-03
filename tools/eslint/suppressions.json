@@ -3527,17 +3527,6 @@
 			"count": 1
 		}
 	},
-	"packages/editor/src/components/blog-title/index.jsx": {
-		"@wordpress/use-recommended-components": {
-			"count": 1
-		},
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
 	"packages/editor/src/components/character-count/index.js": {
 		"gutenberg/use-typescript": {
 			"count": 1
@@ -4053,14 +4042,6 @@
 			"count": 1
 		}
 	},
-	"packages/editor/src/components/page-attributes/test/order.jsdom.test.jsx": {
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
 	"packages/editor/src/components/pattern-duplicate-modal/index.jsx": {
 		"gutenberg/use-typescript": {
 			"count": 1
@@ -4287,9 +4268,6 @@
 		}
 	},
 	"packages/editor/src/components/post-excerpt/panel.jsx": {
-		"@wordpress/use-recommended-components": {
-			"count": 2
-		},
 		"gutenberg/use-typescript": {
 			"count": 1
 		},
@@ -4349,25 +4327,6 @@
 		}
 	},
 	"packages/editor/src/components/post-format/index.jsx": {
-		"@wordpress/use-recommended-components": {
-			"count": 1
-		},
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
-	"packages/editor/src/components/post-format/panel.jsx": {
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
-	"packages/editor/src/components/post-last-edited-panel/index.jsx": {
 		"@wordpress/use-recommended-components": {
 			"count": 1
 		},
@@ -4775,17 +4734,6 @@
 			"count": 1
 		}
 	},
-	"packages/editor/src/components/post-status/index.jsx": {
-		"@wordpress/use-recommended-components": {
-			"count": 4
-		},
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
 	"packages/editor/src/components/post-sticky/check.js": {
 		"gutenberg/use-typescript": {
 			"count": 1
@@ -4795,14 +4743,6 @@
 		"@wordpress/use-recommended-components": {
 			"count": 1
 		},
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
-	"packages/editor/src/components/post-sticky/panel.jsx": {
 		"gutenberg/use-typescript": {
 			"count": 1
 		},
@@ -5135,14 +5075,6 @@
 			"count": 1
 		}
 	},
-	"packages/editor/src/components/posts-per-page/index.jsx": {
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
 	"packages/editor/src/components/preferences-modal/enable-panel.jsx": {
 		"gutenberg/use-typescript": {
 			"count": 1
@@ -5352,25 +5284,6 @@
 	"packages/editor/src/components/sidebar/post-revision-summary.jsx": {
 		"@wordpress/use-recommended-components": {
 			"count": 2
-		},
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
-	"packages/editor/src/components/sidebar/post-summary.jsx": {
-		"gutenberg/use-typescript": {
-			"count": 1
-		},
-		"react/jsx-filename-extension": {
-			"count": 1
-		}
-	},
-	"packages/editor/src/components/site-discussion/index.jsx": {
-		"@wordpress/use-recommended-components": {
-			"count": 3
 		},
 		"gutenberg/use-typescript": {
 			"count": 1

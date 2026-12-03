@@ -20,6 +20,7 @@ import { filterURLForDisplay } from '@wordpress/url';
 import PostPanelRow from '../post-panel-row';
 import { buildTermsTree } from '../../utils/terms';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 function getTitle( post ) {
 	return post?.title?.rendered
@@ -50,8 +51,11 @@ export const getItemPriority = ( name, searchValue ) => {
  * for selecting the parent page of a given page.
  *
  * @return {React.ReactNode} The component to be rendered. Return null if post type is not hierarchical.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export function PageAttributesParent() {
+	deprecateInspectorComponent( 'wp.editor.PageAttributesParent' );
 	const { editPost } = useDispatch( editorStore );
 	const [ fieldValue, setFieldValue ] = useState( '' );
 	const {

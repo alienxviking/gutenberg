@@ -16,6 +16,7 @@ import { copy } from '@wordpress/icons';
 import { store as coreStore } from '@wordpress/core-data';
 import { useCopyToClipboard, useInstanceId } from '@wordpress/compose';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 /**
  * Renders the `PostURL` component.
@@ -29,8 +30,11 @@ import { store as editorStore } from '../../store';
  * @param {() => void}              props.onClose Callback function to be executed when the popover is closed.
  *
  * @return {React.ReactNode} The rendered PostURL component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostURL( { onClose } ) {
+	deprecateInspectorComponent( 'wp.editor.PostURL' );
 	const {
 		isEditable,
 		postSlug,

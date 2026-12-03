@@ -8,13 +8,17 @@ import { usePostScheduleLabel } from './label';
 import PostPanelRow from '../post-panel-row';
 import { store as editorStore } from '../../store';
 import { DESIGN_POST_TYPES } from '../../store/constants';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 /**
  * Renders the Post Schedule Panel component.
  *
  * @return {React.ReactNode} The rendered component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostSchedulePanel() {
+	deprecateInspectorComponent( 'wp.editor.PostSchedulePanel' );
 	const [ popoverAnchor, setPopoverAnchor ] = useState( null );
 	const postType = useSelect(
 		( select ) => select( editorStore ).getCurrentPostType(),

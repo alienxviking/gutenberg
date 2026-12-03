@@ -2,13 +2,17 @@ import { useSelect } from '@wordpress/data';
 import { __, _x } from '@wordpress/i18n';
 import PostPanelRow from '../post-panel-row';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 /**
  * Renders the sync status of a post.
  *
  * @return {React.ReactNode} The rendered sync status component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostSyncStatus() {
+	deprecateInspectorComponent( 'wp.editor.PostSyncStatus' );
 	const { syncStatus, postType } = useSelect( ( select ) => {
 		const { getEditedPostAttribute } = select( editorStore );
 		const meta = getEditedPostAttribute( 'meta' );

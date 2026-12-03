@@ -7,6 +7,7 @@ import { useDispatch, useSelect } from '@wordpress/data';
 import { useState } from '@wordpress/element';
 import { decodeEntities } from '@wordpress/html-entities';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 /**
  * Renders an editable textarea for the post excerpt.
@@ -17,11 +18,14 @@ import { store as editorStore } from '../../store';
  * @param {Object}  props                             - Component props.
  * @param {boolean} [props.hideLabelFromVision=false] - Whether to visually hide the textarea's label.
  * @param {boolean} [props.updateOnBlur=false]        - Whether to update the post on change or use local state and update on blur.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostExcerpt( {
 	hideLabelFromVision = false,
 	updateOnBlur = false,
 } ) {
+	deprecateInspectorComponent( 'wp.editor.PostExcerpt' );
 	const { excerpt, shouldUseDescriptionLabel, usedAttribute } = useSelect(
 		( select ) => {
 			const { getCurrentPostType, getEditedPostAttribute } =

@@ -2,6 +2,8 @@
 
 `PostFeaturedImage` is a React component used to render the Post Featured Image selection tool.
 
+It is deprecated since 7.3: the editor inspector is built with DataForm and no longer uses it. The `editor.PostFeaturedImage` filter below also applies to the featured image field of the post editor inspector.
+
 ## Setup
 
 It includes a `wp.hooks` filter `editor.PostFeaturedImage` that enables developers to replace or extend it.

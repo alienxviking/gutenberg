@@ -8,6 +8,7 @@ import { useSelect, useDispatch } from '@wordpress/data';
 import { useState } from '@wordpress/element';
 import PostTypeSupportCheck from '../post-type-support-check';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 function PageAttributesOrder() {
 	const order = useSelect(
@@ -52,8 +53,11 @@ function PageAttributesOrder() {
  * The component is now not used in core but was kept for backward compatibility.
  *
  * @return {React.ReactNode} The rendered component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PageAttributesOrderWithChecks() {
+	deprecateInspectorComponent( 'wp.editor.PageAttributesOrder' );
 	return (
 		<PostTypeSupportCheck supportKeys="page-attributes">
 			<PageAttributesOrder />

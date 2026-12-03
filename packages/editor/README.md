@@ -498,6 +498,8 @@ _Returns_
 
 ### PageAttributesOrder
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the Page Attributes Order component. A number input in an editor interface for setting the order of a given page. The component is now not used in core but was kept for backward compatibility.
 
 _Returns_
@@ -505,6 +507,8 @@ _Returns_
 - `React.ReactNode`: The rendered component.
 
 ### PageAttributesPanel
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders the Page Attributes Panel component.
 
@@ -514,6 +518,8 @@ _Returns_
 
 ### PageAttributesParent
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the Page Attributes Parent component. A dropdown menu in an editor interface for selecting the parent page of a given page.
 
 _Returns_
@@ -521,6 +527,8 @@ _Returns_
 - `React.ReactNode`: The component to be rendered. Return null if post type is not hierarchical.
 
 ### PageTemplate
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Provides a dropdown menu for selecting and managing post templates.
 
@@ -980,6 +988,8 @@ _Returns_
 
 ### PostAuthor
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the control for selecting the post author.
 
 _Returns_
@@ -1001,6 +1011,8 @@ _Returns_
 
 ### PostAuthorPanel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the Post Author Panel component.
 
 _Returns_
@@ -1008,6 +1020,8 @@ _Returns_
 - `React.ReactNode`: The rendered component.
 
 ### PostComments
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 A form for managing comment status.
 
@@ -1017,6 +1031,8 @@ _Returns_
 
 ### PostDiscussionPanel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 This component allows to update comment and pingback settings for the current post. Internally there are checks whether the current post has support for the above and if the `discussion-panel` panel is enabled.
 
 _Returns_
@@ -1024,6 +1040,8 @@ _Returns_
 - `React.ReactNode`: The rendered PostDiscussionPanel component.
 
 ### PostExcerpt
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders an editable textarea for the post excerpt. Templates, template parts and patterns use the `excerpt` field as a description semantically. Additionally templates and template parts override the `excerpt` field as `description` in REST API. So this component handles proper labeling and updating the edited entity.
 
@@ -1048,6 +1066,8 @@ _Returns_
 
 ### PostExcerptPanel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Is rendered if the post type supports excerpts and allows editing the excerpt.
 
 _Returns_
@@ -1055,6 +1075,8 @@ _Returns_
 - `React.ReactNode`: The rendered PostExcerptPanel component.
 
 ### PostFeaturedImage
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders the component for managing the featured image of a post.
 
@@ -1089,6 +1111,8 @@ _Returns_
 
 ### PostFeaturedImagePanel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the panel for the post featured image.
 
 _Parameters_
@@ -1101,6 +1125,8 @@ _Returns_
 - `React.ReactNode`: The component to be rendered. Return Null if the editor panel is disabled for featured image.
 
 ### PostFormat
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 `PostFormat` a component that allows changing the post format while also providing a suggestion for the current post.
 
@@ -1129,6 +1155,8 @@ _Returns_
 
 ### PostLastRevision
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the component for displaying the last revision of a post.
 
 _Returns_
@@ -1150,6 +1178,8 @@ _Returns_
 
 ### PostLastRevisionPanel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the panel for displaying the last revision of a post.
 
 _Returns_
@@ -1165,6 +1195,8 @@ _Returns_
 - `React.ReactNode`: The rendered PostLockedModal component.
 
 ### PostPendingStatus
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 A component for displaying and toggling the pending status of a post.
 
@@ -1186,6 +1218,8 @@ _Returns_
 - `React.ReactNode`: The rendered child elements or null if the post is already published or the user doesn't have the capability to publish.
 
 ### PostPingbacks
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders a control for enabling or disabling pingbacks and trackbacks in a WordPress post.
 
@@ -1287,6 +1321,8 @@ _Returns_
 
 ### PostSchedulePanel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the Post Schedule Panel component.
 
 _Returns_
@@ -1294,6 +1330,8 @@ _Returns_
 - `React.ReactNode`: The rendered component.
 
 ### PostSticky
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders the PostSticky component. It provides a checkbox control for the sticky post feature.
 
@@ -1323,6 +1361,8 @@ _Returns_
 - `React.ReactNode`: The rendered component.
 
 ### PostSyncStatus
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders the sync status of a post.
 
@@ -1391,6 +1431,8 @@ _Returns_
 - `React.ReactNode`: The rendered component.
 
 ### PostTemplatePanel
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Displays the template controls based on the current editor settings and user permissions.
 
@@ -1464,6 +1506,8 @@ _Returns_
 
 ### PostURL
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Renders the `PostURL` component.
 
 _Usage_
@@ -1496,6 +1540,8 @@ _Returns_
 
 ### PostURLLabel
 
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
+
 Represents a label component for a post URL.
 
 _Returns_
@@ -1503,6 +1549,8 @@ _Returns_
 - `React.ReactNode`: The PostURLLabel component.
 
 ### PostURLPanel
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Renders the `PostURLPanel` component.
 
@@ -1737,6 +1785,8 @@ _Returns_
 - `string`: The label for post schedule.
 
 ### usePostURLLabel
+
+> **Deprecated** since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
 
 Custom hook to get the label for the post URL.
 

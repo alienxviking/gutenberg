@@ -5,8 +5,10 @@ import {
 } from '@wordpress/components';
 import { useDispatch, useSelect } from '@wordpress/data';
 import { store as editorStore } from '../../store';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 function PostPingbacks() {
+	deprecateInspectorComponent( 'wp.editor.PostPingbacks' );
 	const pingStatus = useSelect(
 		( select ) =>
 			select( editorStore ).getEditedPostAttribute( 'ping_status' ) ??
@@ -42,5 +44,7 @@ function PostPingbacks() {
  * in a WordPress post.
  *
  * @module PostPingbacks
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default PostPingbacks;

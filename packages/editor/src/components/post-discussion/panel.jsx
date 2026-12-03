@@ -13,6 +13,7 @@ import PostTypeSupportCheck from '../post-type-support-check';
 import PostComments from '../post-comments';
 import PostPingbacks from '../post-pingbacks';
 import PostPanelRow from '../post-panel-row';
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 const PANEL_NAME = 'discussion-panel';
 
@@ -87,8 +88,11 @@ function PostDiscussionToggle( { isOpen, onClick } ) {
  * above and if the `discussion-panel` panel is enabled.
  *
  * @return {React.ReactNode} The rendered PostDiscussionPanel component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 export default function PostDiscussionPanel() {
+	deprecateInspectorComponent( 'wp.editor.PostDiscussionPanel' );
 	const { isEnabled } = useSelect( ( select ) => {
 		const { isEditorPanelEnabled } = select( editorStore );
 		return {

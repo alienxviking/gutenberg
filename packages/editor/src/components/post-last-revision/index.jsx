@@ -1,37 +1,36 @@
-import { sprintf, __, _n } from '@wordpress/i18n';
+import { sprintf, __ } from '@wordpress/i18n';
 import { Button } from '@wordpress/components';
 import { useSelect, useDispatch } from '@wordpress/data';
 import { backup } from '@wordpress/icons';
 import { addQueryArgs } from '@wordpress/url';
 import PostLastRevisionCheck from './check';
-import PostPanelRow from '../post-panel-row';
 import { store as editorStore } from '../../store';
 import { unlock } from '../../lock-unlock';
-
-function usePostLastRevisionInfo() {
-	return useSelect( ( select ) => {
-		const {
-			getCurrentPostLastRevisionId,
-			getCurrentPostRevisionsCount,
-			getEditorSettings,
-		} = select( editorStore );
-		return {
-			lastRevisionId: getCurrentPostLastRevisionId(),
-			revisionsCount: getCurrentPostRevisionsCount(),
-			disableVisualRevisions:
-				!! getEditorSettings().disableVisualRevisions,
-		};
-	}, [] );
-}
+import { deprecateInspectorComponent } from '../../utils/deprecate-inspector-component';
 
 /**
  * Renders the component for displaying the last revision of a post.
  *
  * @return {React.ReactNode} The rendered component.
+ *
+ * @deprecated since 7.3. The editor inspector is built with DataForm and no longer uses it. Use the Fields API instead.
  */
 function PostLastRevision() {
+	deprecateInspectorComponent( 'wp.editor.PostLastRevision' );
 	const { lastRevisionId, revisionsCount, disableVisualRevisions } =
-		usePostLastRevisionInfo();
+		useSelect( ( select ) => {
+			const {
+				getCurrentPostLastRevisionId,
+				getCurrentPostRevisionsCount,
+				getEditorSettings,
+			} = select( editorStore );
+			return {
+				lastRevisionId: getCurrentPostLastRevisionId(),
+				revisionsCount: getCurrentPostRevisionsCount(),
+				disableVisualRevisions:
+					!! getEditorSettings().disableVisualRevisions,
+			};
+		}, [] );
 	const { setCurrentRevisionId } = unlock( useDispatch( editorStore ) );
 
 	const buttonProps = disableVisualRevisions
@@ -56,43 +55,6 @@ function PostLastRevision() {
 					revisionsCount
 				) }
 			/>
-		</PostLastRevisionCheck>
-	);
-}
-
-export function PrivatePostLastRevision() {
-	const { lastRevisionId, revisionsCount, disableVisualRevisions } =
-		usePostLastRevisionInfo();
-	const { setCurrentRevisionId } = unlock( useDispatch( editorStore ) );
-
-	const buttonProps = disableVisualRevisions
-		? {
-				href: addQueryArgs( 'revision.php', {
-					revision: lastRevisionId,
-				} ),
-			}
-		: { onClick: () => setCurrentRevisionId( lastRevisionId ) };
-
-	return (
-		<PostLastRevisionCheck>
-			<PostPanelRow label={ __( 'Revisions' ) }>
-				<Button
-					{ ...buttonProps }
-					className="editor-private-post-last-revision__button"
-					text={ revisionsCount }
-					aria-label={ sprintf(
-						/* translators: %d: number of revisions. */
-						_n(
-							'Open revisions screen: %d revision',
-							'Open revisions screen: %d revisions',
-							revisionsCount
-						),
-						revisionsCount
-					) }
-					variant="tertiary"
-					size="compact"
-				/>
-			</PostPanelRow>
 		</PostLastRevisionCheck>
 	);
 }
