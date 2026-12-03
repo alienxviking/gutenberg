@@ -4,7 +4,7 @@
 
 ### Deprecations
 
--   Deprecate the components of the editor inspector that the DataForm-based inspector replaced: `PageAttributesOrder`, `PageAttributesPanel`, `PageAttributesParent`, `PageTemplate`, `PostAuthor`, `PostAuthorPanel`, `PostComments`, `PostDiscussionPanel`, `PostExcerpt`, `PostExcerptPanel`, `PostFeaturedImage`, `PostFeaturedImagePanel`, `PostFormat`, `PostLastRevision`, `PostLastRevisionPanel`, `PostPendingStatus`, `PostPingbacks`, `PostSchedulePanel`, `PostSticky`, `PostSyncStatus`, `PostTemplatePanel`, `PostURL`, `PostURLLabel`, `PostURLPanel` and `usePostURLLabel` ([#](https://github.com/WordPress/gutenberg/pull/)).
+-   Deprecate the components of the editor inspector that the DataForm-based inspector replaced: `PageAttributesOrder`, `PageAttributesPanel`, `PageAttributesParent`, `PageTemplate`, `PostAuthor`, `PostAuthorPanel`, `PostComments`, `PostDiscussionPanel`, `PostExcerpt`, `PostExcerptPanel`, `PostFeaturedImage`, `PostFeaturedImagePanel`, `PostFormat`, `PostLastRevision`, `PostLastRevisionPanel`, `PostPendingStatus`, `PostPingbacks`, `PostSchedulePanel`, `PostSticky`, `PostSyncStatus`, `PostTemplatePanel`, `PostURL`, `PostURLLabel`, `PostURLPanel` and `usePostURLLabel` ([#87902](https://github.com/WordPress/gutenberg/pull/87902)).
 
 ### Bug Fixes
 
