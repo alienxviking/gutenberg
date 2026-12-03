@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Enhancements
+
+-   Show a selected item in the `grid` and `pickerGrid` layouts with a neutral background behind the whole card, as a selected table row has, instead of a dark ring outside the preview. The focus ring no longer stacks on a selection ring ([#87895](https://github.com/WordPress/gutenberg/pull/87895)).
+
+### Bug Fixes
+
+-   Show a placeholder preview and the selection checkbox on `pickerGrid` items without media, as the `grid` layout does, so their selection is visible ([#87895](https://github.com/WordPress/gutenberg/pull/87895)).
+
 ## 22.2.0 (2026-12-02)
 
 ### Enhancements
